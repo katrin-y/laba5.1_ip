@@ -1,0 +1,2 @@
+Hello world! Hello Java. World of Java programming.
+Hello HELLO hello - different words due to case sensitivity.
